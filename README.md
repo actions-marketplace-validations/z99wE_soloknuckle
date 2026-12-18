@@ -19,6 +19,7 @@
   <a href="https://www.curatedmcp.com/marketplace/soloknuckle"><img src="https://www.curatedmcp.com/api/badge/soloknuckle" alt="Listed on CuratedMCP"></a>
   <a href="https://github.com/Sagargupta16/awesome-mcp-servers"><img src="https://sagargupta.online/awesome-mcp-servers/badge.svg" alt="Listed in Awesome MCP Servers"></a>
   <a href="https://altern.ai/ai/soloknuckle" target="_blank" rel="noopener"><img src="https://data.altern.ai/alternbadge.png" alt="Featured on Altern" width="150" height="32"></a>
+  <a href="https://goodaitools.com/ai/soloknuckle"><img src="https://goodaitools.com/assets/images/badge-dark.png" alt="Listed on Good AI Tools" height="54"></a>
 </p>
 
 **Every security tool tells *people* to be more careful. Soloknuckle is the one that makes the *AI writing your code* be careful — not by asking, but by handing it a veto it cannot argue with.**
@@ -200,6 +201,13 @@ Prefer a locally installed binary (fastest startup, fully offline):
 ```bash
 npm install -g soloknuckle
 # then use:  "command": "soloknuckle-mcp"
+```
+
+Or install via Homebrew:
+
+```bash
+brew tap z99wE/tap
+brew install soloknuckle
 ```
 
 And `npx soloknuckle init` auto-detects your editor and scaffolds `mcp-config.json` + `SKILL.md` for the agents you actually use — including a universal prompt that tells the agent to read `AGENTS.md` and run `npx soloknuckle check` before it finishes any task.
@@ -704,6 +712,12 @@ Linters check style; Snyk checks CVEs. Soloknuckle adds what neither covers: mut
 Built for solo founders and small teams who move fast with AI and need a knuckle-dragging gatekeeper that refuses to let bad code through.
 
 ---
+
+## Sponsor
+
+If Soloknuckle saves you time or catches issues before they ship, you can sponsor ongoing maintenance:
+
+- GitHub Sponsors: https://github.com/sponsors/z99wE
 
 ## License
 
