@@ -20,6 +20,7 @@
   <a href="https://github.com/Sagargupta16/awesome-mcp-servers"><img src="https://sagargupta.online/awesome-mcp-servers/badge.svg" alt="Listed in Awesome MCP Servers"></a>
   <a href="https://altern.ai/ai/soloknuckle" target="_blank" rel="noopener"><img src="https://data.altern.ai/alternbadge.png" alt="Featured on Altern" width="150" height="32"></a>
   <a href="https://goodaitools.com/ai/soloknuckle"><img src="https://goodaitools.com/assets/images/badge-dark.png" alt="Listed on Good AI Tools" height="54"></a>
+  <a href="https://openhunts.com" target="_blank" title="OpenHunts Club"><img alt="OpenHunts Club Member" height="42" src="https://cdn.openhunts.com/badges/club.webp" width="195"></a>
 </p>
 
 **Every security tool tells *people* to be more careful. Soloknuckle is the one that makes the *AI writing your code* be careful — not by asking, but by handing it a veto it cannot argue with.**
